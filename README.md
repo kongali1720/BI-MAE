@@ -18,6 +18,41 @@
 
 <br/>
 
+---
+
+<div align="center">
+
+## 👨‍💻 Core Development Team
+*The Minds Behind the Infrastructure*
+
+---
+
+<table style="width:100%; border:none;">
+  <tr>
+    <td align="center" width="50%">
+      <h3>⚡ JOSEPTH | NAUFAL | HABIB AHMAD</h3>
+      <p><b>Founder & Lead Architect</b><br>
+      <i>Blockchain Infrastructure • Web3 Strategy • System Engineer</i></p>
+    </td>
+    <td align="center" width="50%">
+      <h3>⚡ KONGALI</h3>
+      <p><b>Lead Developer & Researcher</b><br>
+      <i>Smart Contract Dev • Security Audit • Automation Specialist</i></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌌 BI-MAE Technology Division
+> **"Building Secure, Scalable, and Integrated Multi-Asset Blockchain Infrastructure"**
+
+`Full Stack Web3` • `Automated Liquidity` • `Payment Gateway Protocol`
+
+</div>
+
+--- 
+
 [Executive Summary](#-executive-summary) &bull;
 [System Architecture](#-system-architecture--the-galaxy-flywheel) &bull;
 [Tokenomics](#-tokenomics-engine) &bull;
